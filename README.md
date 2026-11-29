@@ -85,10 +85,10 @@ python -m streamlit run app.py
 
 ## Features
 
-- **� Interface 0:** Credit Risk Performance
-- **📊 Interface 1:** Customer Risk Insight
-- **🔄 Interface 2:** Risk Score Analysis
-- **🎯 Interface 3:** Risk Prediction & Strategy Optimization
+- ** Interface 0:** Credit Risk Performance
+- ** Interface 1:** Customer Risk Insight
+- ** Interface 2:** Risk Score Analysis
+- ** Interface 3:** Risk Prediction & Strategy Optimization
 
 ## Project Structure
 
